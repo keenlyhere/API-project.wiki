@@ -1,0 +1,1 @@
+![Deja-Moo database schema](https://github.com/keenlyhere/API-project/blob/main/backend/assets/airbnb_dbdiagram.png?raw=true)
